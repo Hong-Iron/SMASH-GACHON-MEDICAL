@@ -1,0 +1,34 @@
+{
+ "region": "인천 연수구",
+ "nameEn": "Gachon University Medical Campus",
+ "added": "2026-11-01T02:27",
+ "rank": 298,
+ "total": 337,
+ "nearby": [
+  {
+   "code": "INHATC",
+   "campus": "인하공업전문대학",
+   "km": 3.9
+  },
+  {
+   "code": "INHA",
+   "campus": "인하대학교",
+   "km": 4.3
+  },
+  {
+   "code": "YONSEI-INTL",
+   "campus": "연세대학교 국제캠퍼스",
+   "km": 4.7
+  },
+  {
+   "code": "CHUNGWOON-INCHEON",
+   "campus": "청운대학교 인천캠퍼스",
+   "km": 6.0
+  },
+  {
+   "code": "JAENEUNG",
+   "campus": "재능대학교 송림캠퍼스",
+   "km": 6.8
+  }
+ ]
+}
